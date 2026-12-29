@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111915181299",
+    "project_id": "eventtrack-7da7e",
+    "storage_bucket": "eventtrack-7da7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111915181299:android:22ee0c855148d30183c386",
+        "android_client_info": {
+          "package_name": "com.example.eventtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx18_9VdJjQSt4QDwc_2d1GKjKkJlfmkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
